@@ -1,0 +1,2 @@
+Welcome to the peer_to_peer wiki!
+![peer to peer](https://www.google.sn/imgres?imgurl=http%3A%2F%2Fistocktrade.co.za%2Fwp-content%2Fuploads%2F2016%2F07%2FPeer-2-Peer.jpg&imgrefurl=http%3A%2F%2Fistocktrade.co.za%2Fpeer-2-peer%2F&docid=ym6uKCZ6UacSmM&tbnid=87jOlA7jnn-ssM%3A&vet=10ahUKEwjdtqqqv4rdAhXi-ioKHSaPC9wQMwgoKAMwAw..i&w=525&h=140&bih=763&biw=1600&q=application%20peer%20to%20peer&ved=0ahUKEwjdtqqqv4rdAhXi-ioKHSaPC9wQMwgoKAMwAw&iact=mrc&uact=8)
